@@ -1,0 +1,7 @@
+interface:
+  display_name: "Apple Official IAP"
+  short_description: "按官方网页展示层无头采集套餐与地区价格"
+  default_prompt: "使用 $apple-official-appstore-iap，按 Apple 官方网页展示层采集指定 App 的内购套餐、时长、产品标识和各地区价格。"
+
+policy:
+  allow_implicit_invocation: true

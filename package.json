@@ -1,0 +1,9 @@
+{
+  "name": "apple-official-appstore-iap",
+  "private": true,
+  "type": "module",
+  "description": "Official Apple Catalog top-in-apps collector helpers",
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
